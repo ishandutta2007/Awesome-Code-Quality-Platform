@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19" />
+      <stop offset="50%" stop-color="#0d1527" />
+      <stop offset="100%" stop-color="#050811" />
+    </linearGradient>
+
+    <!-- Glowing Border Gradient with animation -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1">
+        <animate attributeName="stop-color" values="#6366f1;#38bdf8;#a855f7;#ec4899;#6366f1" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#a855f7;#ec4899;#6366f1;#38bdf8" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#ec4899;#6366f1;#38bdf8;#a855f7" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Title Gradient -->
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#c084fc;#38bdf8" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Glow Filters -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="badgeGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <style>
+      @keyframes scanline {
+        0% { transform: translateY(0px); opacity: 0; }
+        20% { opacity: 0.8; }
+        80% { opacity: 0.8; }
+        100% { transform: translateY(320px); opacity: 0; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+      }
+      @keyframes floatAlt {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(8px); }
+      }
+      .scanner-beam {
+        animation: scanline 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      .floating-card-1 {
+        animation: floatSlow 5s ease-in-out infinite;
+      }
+      .floating-card-2 {
+        animation: floatAlt 6s ease-in-out infinite;
+      }
+      .title-text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 800;
+        letter-spacing: -0.5px;
+      }
+      .subtitle-text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 400;
+      }
+      .code-font {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', Courier, monospace;
+      }
+    </style>
+  </defs>
+
+  <!-- Background Base Canvas -->
+  <rect width="1200" height="380" rx="20" fill="url(#bgGrad)" />
+  
+  <!-- Outer Animated Glowing Border -->
+  <rect x="2" y="2" width="1196" height="376" rx="19" fill="none" stroke="url(#borderGrad)" stroke-width="2.5" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="180" cy="100" r="140" fill="#4f46e5" opacity="0.18" filter="url(#glow)">
+    <animate attributeName="r" values="130;160;130" dur="7s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1020" cy="260" r="150" fill="#06b6d4" opacity="0.15" filter="url(#glow)">
+    <animate attributeName="r" values="140;170;140" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="600" cy="190" r="120" fill="#8b5cf6" opacity="0.12" filter="url(#glow)" />
+
+  <!-- Background Grid Lines -->
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="380" />
+    <line x1="180" y1="0" x2="180" y2="380" />
+    <line x1="300" y1="0" x2="300" y2="380" />
+    <line x1="420" y1="0" x2="420" y2="380" />
+    <line x1="540" y1="0" x2="540" y2="380" />
+    <line x1="660" y1="0" x2="660" y2="380" />
+    <line x1="780" y1="0" x2="780" y2="380" />
+    <line x1="900" y1="0" x2="900" y2="380" />
+    <line x1="1020" y1="0" x2="1020" y2="380" />
+    <line x1="1140" y1="0" x2="1140" y2="380" />
+    
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="0" y1="300" x2="1200" y2="300" />
+  </g>
+
+  <!-- Animated Scanner Bar -->
+  <g class="scanner-beam">
+    <rect x="40" y="30" width="1120" height="2" fill="url(#borderGrad)" opacity="0.9" filter="url(#glow)" />
+  </g>
+
+  <!-- Top Category Chip -->
+  <g transform="translate(60, 48)">
+    <rect width="240" height="30" rx="15" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.2" />
+    <circle cx="16" cy="15" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="30" y="20" fill="#a5b4fc" font-size="12" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" letter-spacing="0.5">DEVSECOPS &amp; CODE HEALTH</text>
+  </g>
+
+  <!-- Main Titles -->
+  <g transform="translate(60, 130)">
+    <g transform="translate(0, -32)">
+      <rect width="44" height="44" rx="10" fill="#312e81" stroke="#818cf8" stroke-width="1.5" />
+      <path d="M14 22L20 28L30 16" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    
+    <text x="56" y="2" fill="url(#textGrad)" font-size="36" class="title-text">Awesome Code Quality Platform</text>
+    <text x="2" y="42" fill="#94a3b8" font-size="16" class="subtitle-text">Curated SaaS Platforms, Open-Source Analyzers, Linters, Security Scanners &amp; Tech Debt Insights</text>
+  </g>
+
+  <!-- Floating Live Cards -->
+  <g class="floating-card-1" transform="translate(60, 215)">
+    <rect width="320" height="110" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1.2" />
+    <circle cx="32" cy="35" r="14" fill="#065f46" />
+    <path d="M26 35L30 39L38 31" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="56" y="32" fill="#f8fafc" font-size="14" font-family="'Segoe UI', sans-serif" font-weight="700">Quality Gate: Passed</text>
+    <text x="56" y="48" fill="#10b981" font-size="12" font-family="'Segoe UI', sans-serif" font-weight="600">&#x2713; A+ Maintainability Rating</text>
+    <line x1="20" y1="68" x2="300" y2="68" stroke="#1e293b" stroke-width="1" />
+    <text x="24" y="92" fill="#64748b" font-size="12" class="code-font">Bugs: <tspan fill="#38bdf8" font-weight="bold">0</tspan></text>
+    <text x="110" y="92" fill="#64748b" font-size="12" class="code-font">Vulns: <tspan fill="#34d399" font-weight="bold">0</tspan></text>
+    <text x="200" y="92" fill="#64748b" font-size="12" class="code-font">Coverage: <tspan fill="#a855f7" font-weight="bold">98.4%</tspan></text>
+  </g>
+
+  <g class="floating-card-2" transform="translate(410, 215)">
+    <rect width="340" height="110" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1.2" />
+    <circle cx="32" cy="35" r="14" fill="#1e1b4b" />
+    <path d="M25 41V31L33 27L41 31V41L33 45L25 41Z" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linejoin="round" />
+    <text x="56" y="32" fill="#f8fafc" font-size="14" font-family="'Segoe UI', sans-serif" font-weight="700">Multi-Engine Static Analysis</text>
+    <text x="56" y="48" fill="#818cf8" font-size="12" font-family="'Segoe UI', sans-serif" font-weight="600">30+ Languages &#x2022; AST &amp; Data Flow</text>
+    <line x1="20" y1="68" x2="320" y2="68" stroke="#1e293b" stroke-width="1" />
+    <rect x="24" y="78" width="80" height="20" rx="6" fill="#1e293b" />
+    <text x="32" y="92" fill="#cbd5e1" font-size="11" class="code-font">SAST / DAST</text>
+    <rect x="112" y="78" width="70" height="20" rx="6" fill="#1e293b" />
+    <text x="120" y="92" fill="#cbd5e1" font-size="11" class="code-font">Linters</text>
+    <rect x="190" y="78" width="130" height="20" rx="6" fill="#1e293b" />
+    <text x="198" y="92" fill="#cbd5e1" font-size="11" class="code-font">Debt Hotspots</text>
+  </g>
+
+  <!-- Right Decorative Live Radar / Shield -->
+  <g transform="translate(860, 110)">
+    <rect width="280" height="215" rx="16" fill="#0b1120" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4,4" opacity="0.9" />
+    <circle cx="140" cy="90" r="55" fill="none" stroke="#6366f1" stroke-width="2" opacity="0.6">
+      <animate attributeName="r" values="45;65;45" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="140" cy="90" r="38" fill="#1e1b4b" stroke="#38bdf8" stroke-width="2.5" filter="url(#badgeGlow)" />
+    <path d="M140 70L145 85L160 90L145 95L140 110L135 95L120 90L135 85Z" fill="#38bdf8">
+      <animateTransform attributeName="transform" type="rotate" from="0 140 90" to="360 140 90" dur="12s" repeatCount="indefinite" />
+    </path>
+    <text x="140" y="165" text-anchor="middle" fill="#f1f5f9" font-size="14" font-family="'Segoe UI', sans-serif" font-weight="700">Continuous Inspection</text>
+    <text x="140" y="186" text-anchor="middle" fill="#38bdf8" font-size="12" class="code-font">100% CI/CD Automated</text>
+  </g>
+</svg>
