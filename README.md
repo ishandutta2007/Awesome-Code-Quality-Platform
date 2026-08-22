@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SonarQube / SonarCloud](https://www.sonarsource.com/)**  
-
-  Industry-standard continuous code quality and security platform with deep analysis across dozens of languages, quality gates, and both self-hosted (SonarQube) and SaaS (SonarCloud) options.
-
-
-
-- **[DeepSource](https://deepsource.com/)**  
-
-  Modern automated code review platform focused on low false positives, Autofix suggestions, and comprehensive static analysis for quality and security.
-
-
-
-- **[Codacy](https://www.codacy.com/)**  
-
-  Automated code quality and security platform that unifies static analysis, coverage, and duplication detection with strong Git provider integrations.
-
-
-
-- **[CodeScene](https://codescene.com/)**  
-
-  Behavioral code analysis platform that combines traditional metrics with developer activity and hotspot detection to prioritize technical debt.
-
-
-
-- **[Semgrep](https://semgrep.dev/)**  
-
-  Fast, customizable static analysis platform (with a powerful open-source engine) focused on security and custom rule writing across many languages.
-
-
-
-- **[CodeClimate](https://codeclimate.com/)**  
-
-  Code quality and maintainability platform that provides technical debt insights, test coverage, and velocity metrics for engineering teams.
-
-
-
-- **[Qodana (JetBrains)](https://www.jetbrains.com/qodana/)**  
-
-  Static analysis platform that brings JetBrains IDE-grade inspections into CI/CD pipelines with support for a wide range of languages.
-
-
-
-- **[GitHub Code Scanning (CodeQL / formerly LGTM)](https://github.com/features/security)**  
-
-  Native GitHub static analysis powered by CodeQL, offering deep semantic queries and tight integration with pull requests and security alerts.
-
-
-
-- **[Kiuwan](https://www.kiuwan.com/)**  
-
-  Enterprise code analysis platform covering security, quality, and lifecycle management with strong governance features.
-
-
-
-- **[CAST Highlight](https://www.castsoftware.com/)**  
-
-  Application portfolio analysis platform focused on software intelligence, technical debt, and cloud readiness at scale.
+| Platform | Overview / Focus | Starting Pricing | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[SonarQube Cloud / SonarCloud](https://www.sonarsource.com/)** | Industry-standard continuous code quality and security platform with deep analysis across 30+ languages, quality gates, and PR analysis. | **$32/month** (Team tier, based on lines of code) | **Free forever** for all public/open-source repositories (unlimited LOC); free for private repositories up to **50,000 LOC** and up to **5 users**. 14-day free trial on paid plans. |
+| **[DeepSource](https://deepsource.com/)** | Modern automated code review platform focused on low false positives, Autofix suggestions, and comprehensive static analysis for quality and security. | **$30/contributor/month** (Team tier, billed annually) | **Free forever** for individuals (unlimited public & private repos); free for teams up to **3 members**, **1 private repo**, and up to **3 SCA targets** (unlimited public repos). 14-day free trial for Team plan. |
+| **[Codacy](https://www.codacy.com/)** | Automated code quality and security platform that unifies static analysis, test coverage, and duplication detection with strong Git provider integrations. | **$18/developer/month** (billed annually) or **$21/developer/month** (billed monthly) (Team plan) | **Free forever** for open-source projects and individual developers (Developer plan with IDE plugins & basic scans); **14-day free trial** for Team plan (up to 30 devs and 100 private repos, no credit card required). |
+| **[CodeScene](https://codescene.com/)** | Behavioral code analysis platform combining technical metrics with developer activity, hotspot detection, and technical debt prioritization. | **€18/active author/month** (Standard Cloud tier) | **Free forever** Community Edition for public open-source repositories; **14-day free trial** for cloud/on-premise versions with full features (no credit card required). |
+| **[Semgrep](https://semgrep.dev/)** | Fast, customizable static analysis platform (with open-source engine) for custom rule writing, SAST, SCA, and secrets detection. | **$30–$40/contributor/month** (Team tier, billed annually) | **Free forever** for teams up to **10 active contributors**, **10 private repositories**, and **60 AI credits/month** (unlimited open-source scans via CLI/Community Edition). |
+| **[CodeClimate (Qlty)](https://codeclimate.com/)** | Code quality, maintainability, and test coverage platform providing automated PR reviews and technical debt analysis. | **$20/contributor/month** (Pro tier) | **Free forever** for open-source projects and includes **1,000 analysis minutes/month** on the free tier; **14-day free trial** for paid plans. |
+| **[Qodana (JetBrains)](https://www.jetbrains.com/qodana/)** | Static analysis platform that brings JetBrains IDE-grade inspections into CI/CD pipelines with support for a wide range of languages. | **$5/contributor/month** (Ultimate tier, min. 3 contributors = $15/month) | **Free forever** Community tier with unlimited lines of code & tests (limited language support: JVM, Python, PHP; excludes JS/TS & Go); **60-day free trial** for Ultimate / Ultimate Plus. |
+| **[GitHub Code Scanning (CodeQL)](https://github.com/features/security)** | Native GitHub static analysis powered by CodeQL, offering deep semantic queries and tight integration with pull requests and security alerts. | **$30/active committer/month** (GitHub Code Security add-on for GitHub Team/Enterprise) | **Free forever** for all public/open-source repositories on GitHub.com (includes CodeQL scanning, Dependabot alerts & pull request integration); no free tier for private repos. |
+| **[Kiuwan](https://www.kiuwan.com/)** | Enterprise code analysis platform covering security (SAST), quality (QA), and lifecycle management with strong governance features. | **$124/user/month** (billed annually at $1,488/year, Starter plan for up to 2 users and 1 app) | **14-day free trial** (allows scanning up to 1 application to assess code security, vulnerability baseline, and QA metrics; no free-forever plan). |
+| **[CAST Highlight](https://www.castsoftware.com/)** | Application portfolio analysis platform focused on software intelligence, technical debt, and cloud readiness at scale. | **$6,800 (€6,300)/year** per single named application (Complete Insights subscription) | **14-day free trial** (provides full platform access with pre-loaded sample application portfolio scan; no free-forever plan). |
 
 
 
